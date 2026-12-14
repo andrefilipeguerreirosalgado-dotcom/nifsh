@@ -1,0 +1,84 @@
+Downloading index: library_index.tar.bz2 0 B / 4.60 MiB    0.00%Downloading index: library_index.tar.bz2 downloaded
+Downloading index: package_index.tar.bz2 0 B / 112.97 KiB    0.00%Downloading index: package_index.tar.bz2 downloaded
+Downloading index: package_esp32_index.json 0 B / 720.12 KiB    0.00%Downloading index: package_esp32_index.json downloaded
+Downloading missing tool builtin:serial-discovery@1.5.2...
+builtin:serial-discovery@1.5.2 0 B / 2.06 MiB    0.00%builtin:serial-discovery@1.5.2 downloaded
+Installing builtin:serial-discovery@1.5.2...
+Skipping tool configuration....
+builtin:serial-discovery@1.5.2 installed
+Downloading missing tool builtin:serial-monitor@0.15.0...
+builtin:serial-monitor@0.15.0 0 B / 2.33 MiB    0.00%builtin:serial-monitor@0.15.0 downloaded
+Installing builtin:serial-monitor@0.15.0...
+Skipping tool configuration....
+builtin:serial-monitor@0.15.0 installed
+Downloading missing tool builtin:ctags@5.8-arduino12...
+builtin:ctags@5.8-arduino12 0 B / 555.43 KiB    0.00%builtin:ctags@5.8-arduino12 downloaded
+Installing builtin:ctags@5.8-arduino12...
+Skipping tool configuration....
+builtin:ctags@5.8-arduino12 installed
+Downloading missing tool builtin:dfu-discovery@0.1.2...
+builtin:dfu-discovery@0.1.2 0 B / 1.65 MiB    0.00%builtin:dfu-discovery@0.1.2 downloaded
+Installing builtin:dfu-discovery@0.1.2...
+Skipping tool configuration....
+builtin:dfu-discovery@0.1.2 installed
+Downloading missing tool builtin:mdns-discovery@1.1.0...
+builtin:mdns-discovery@1.1.0 0 B / 3.07 MiB    0.00%builtin:mdns-discovery@1.1.0 downloaded
+Installing builtin:mdns-discovery@1.1.0...
+Skipping tool configuration....
+builtin:mdns-discovery@1.1.0 installed
+Downloading index: package_index.tar.bz2 0 B / 112.97 KiB    0.00%Downloading index: package_index.tar.bz2 downloaded
+Downloading index: package_esp32_index.json 0 B / 720.12 KiB    0.00%Downloading index: package_esp32_index.json downloaded
+Downloading packages...
+esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 90.02 MiB    0.00%esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 90.02 MiB    0.00%esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0 38.94 MiB / 90.02 MiB   43.25%esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0 downloaded
+esp32:xtensa-esp32s2-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 64.71 MiB    0.00%esp32:xtensa-esp32s2-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 64.71 MiB    0.00%esp32:xtensa-esp32s2-elf-gcc@esp-2021r2-patch5-8.4.0 downloaded
+esp32:xtensa-esp32s3-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 64.94 MiB    0.00%esp32:xtensa-esp32s3-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 64.94 MiB    0.00%esp32:xtensa-esp32s3-elf-gcc@esp-2021r2-patch5-8.4.0 downloaded
+esp32:xtensa-esp-elf-gdb@11.2_20220823 0 B / 25.70 MiB    0.00%esp32:xtensa-esp-elf-gdb@11.2_20220823 downloaded
+esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 183.48 MiB    0.00%esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 0 B / 183.48 MiB    0.00%esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 46.38 MiB / 183.48 MiB   25.28% 00m01sesp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 87.90 MiB / 183.48 MiB   47.91%esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 122.75 MiB / 183.48 MiB   66.90%esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 167.09 MiB / 183.48 MiB   91.07%esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 downloaded
+esp32:riscv32-esp-elf-gdb@11.2_20220823 0 B / 25.56 MiB    0.00%esp32:riscv32-esp-elf-gdb@11.2_20220823 downloaded
+esp32:openocd-esp32@v0.12.0-esp32-20230921 0 B / 2.09 MiB    0.00%esp32:openocd-esp32@v0.12.0-esp32-20230921 downloaded
+esp32:esptool_py@4.5.1 0 B / 94.65 KiB    0.00%esp32:esptool_py@4.5.1 downloaded
+esp32:mkspiffs@0.2.3 0 B / 49.46 KiB    0.00%esp32:mkspiffs@0.2.3 downloaded
+esp32:mklittlefs@3.0.0-gnu12-dc7f933 0 B / 45.68 KiB    0.00%esp32:mklittlefs@3.0.0-gnu12-dc7f933 downloaded
+arduino:dfu-util@0.11.0-arduino5 0 B / 2.18 MiB    0.00%arduino:dfu-util@0.11.0-arduino5 downloaded
+esp32:esp32@2.0.17 0 B / 242.86 MiB    0.00%esp32:esp32@2.0.17 0 B / 242.86 MiB    0.00%esp32:esp32@2.0.17 30.00 MiB / 242.86 MiB   12.35% 00m02sesp32:esp32@2.0.17 60.00 MiB / 242.86 MiB   24.71% 00m01sesp32:esp32@2.0.17 81.56 MiB / 242.86 MiB   33.58% 00m01sesp32:esp32@2.0.17 110.00 MiB / 242.86 MiB   45.29% 00m01sesp32:esp32@2.0.17 110.00 MiB / 242.86 MiB   45.29%esp32:esp32@2.0.17 144.45 MiB / 242.86 MiB   59.48%esp32:esp32@2.0.17 171.03 MiB / 242.86 MiB   70.42%esp32:esp32@2.0.17 205.17 MiB / 242.86 MiB   84.48%esp32:esp32@2.0.17 234.13 MiB / 242.86 MiB   96.41%esp32:esp32@2.0.17 downloaded
+Installing esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0...
+Skipping tool configuration....
+esp32:xtensa-esp32-elf-gcc@esp-2021r2-patch5-8.4.0 installed
+Installing esp32:xtensa-esp32s2-elf-gcc@esp-2021r2-patch5-8.4.0...
+Skipping tool configuration....
+esp32:xtensa-esp32s2-elf-gcc@esp-2021r2-patch5-8.4.0 installed
+Installing esp32:xtensa-esp32s3-elf-gcc@esp-2021r2-patch5-8.4.0...
+Skipping tool configuration....
+esp32:xtensa-esp32s3-elf-gcc@esp-2021r2-patch5-8.4.0 installed
+Installing esp32:xtensa-esp-elf-gdb@11.2_20220823...
+Skipping tool configuration....
+esp32:xtensa-esp-elf-gdb@11.2_20220823 installed
+Installing esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0...
+Skipping tool configuration....
+esp32:riscv32-esp-elf-gcc@esp-2021r2-patch5-8.4.0 installed
+Installing esp32:riscv32-esp-elf-gdb@11.2_20220823...
+Skipping tool configuration....
+esp32:riscv32-esp-elf-gdb@11.2_20220823 installed
+Installing esp32:openocd-esp32@v0.12.0-esp32-20230921...
+Skipping tool configuration....
+esp32:openocd-esp32@v0.12.0-esp32-20230921 installed
+Installing esp32:esptool_py@4.5.1...
+Skipping tool configuration....
+esp32:esptool_py@4.5.1 installed
+Installing esp32:mkspiffs@0.2.3...
+Skipping tool configuration....
+esp32:mkspiffs@0.2.3 installed
+Installing esp32:mklittlefs@3.0.0-gnu12-dc7f933...
+Skipping tool configuration....
+esp32:mklittlefs@3.0.0-gnu12-dc7f933 installed
+Installing arduino:dfu-util@0.11.0-arduino5...
+Skipping tool configuration....
+arduino:dfu-util@0.11.0-arduino5 installed
+Installing platform esp32:esp32@2.0.17...
+Skipping platform configuration....
+Platform esp32:esp32@2.0.17 installed
+Downloading LovyanGFX@1.3.1...
+LovyanGFX@1.3.1 0 B / 46.83 MiB    0.00%LovyanGFX@1.3.1 0 B / 46.83 MiB    0.00%LovyanGFX@1.3.1 36.18 MiB / 46.83 MiB   77.27%LovyanGFX@1.3.1 downloaded
+Installing LovyanGFX@1.3.1...
+Installed LovyanGFX@1.3.1
+Error installing ESP32-A2DP: Library 'ESP32-A2DP@latest' not found
