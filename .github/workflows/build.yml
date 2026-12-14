@@ -20,7 +20,8 @@ jobs:
           exec > >(tee build.log) 2>&1
           arduino-cli core update-index
           arduino-cli core install esp32:esp32@2.0.17
-          arduino-cli lib install LovyanGFX ESP32-A2DP
+          arduino-cli lib install LovyanGFX
+          arduino-cli lib install --git-url https://github.com/pschatzmann/ESP32-A2DP
           arduino-cli lib install --git-url https://github.com/pschatzmann/arduino-libhelix
           arduino-cli compile --fqbn esp32:esp32:esp32:PartitionScheme=huge_app --build-path out esp32_music_clock
           pip install esptool==4.8.1
