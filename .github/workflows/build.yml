@@ -1,0 +1,32 @@
+name: build
+run-name: build ${{ inputs.id }}
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        required: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      ARDUINO_BOARD_MANAGER_ADDITIONAL_URLS: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      ARDUINO_LIBRARY_ENABLE_UNSAFE_INSTALL: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - run: |
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@2.0.17
+          arduino-cli lib install LovyanGFX ESP32-A2DP
+          arduino-cli lib install --git-url https://github.com/pschatzmann/arduino-libhelix
+          arduino-cli compile --fqbn esp32:esp32:esp32:PartitionScheme=huge_app --build-path out esp32_music_clock
+          pip install esptool==4.8.1
+          BOOT=$(find ~/.arduino15/packages/esp32 -name boot_app0.bin | head -n 1)
+          esptool.py --chip esp32 merge_bin -o firmware.bin 0x1000 out/*.ino.bootloader.bin 0x8000 out/*.ino.partitions.bin 0xe000 "$BOOT" 0x10000 out/esp32_music_clock.ino.bin
+          git config user.name builder
+          git config user.email builder@users.noreply.github.com
+          git add firmware.bin
+          git commit -m firmware || true
+          git push
